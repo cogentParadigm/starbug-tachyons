@@ -3,7 +3,7 @@
   <head>
 {{ publish("hook/global.head.html.twig") }}
   </head>
-  <body class="sans-serif near-black bg-white">
+  <body class="sans-serif near-black {{ route.getOption("bodyBg")|default("bg-white") }}">
     {% if route.hasOption("pageTemplate") %}
       {{ include([route.getOption("pageTemplate") ~ ".html.twig", "page.html.twig"]) }}
     {% else %}

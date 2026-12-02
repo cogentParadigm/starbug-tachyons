@@ -53,11 +53,14 @@
   --container-padding: var(--spacing-large);
 }
 
-.container {
+.container, .container-fluid {
   margin-left: auto;
   margin-right: auto;
   padding-left: var(--container-padding);
   padding-right: var(--container-padding);
+}
+
+.container {
   @media (--breakpoint-large) {
     max-width: var(--container-width);
   }

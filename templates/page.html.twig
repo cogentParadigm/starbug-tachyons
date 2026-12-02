@@ -1,7 +1,11 @@
-<a href="#navigation" class="link sr-only sr-only-focusable">Skip to navigation</a>
-<a href="#content" class="link sr-only sr-only-focusable">Skip to main content</a>
-<div class="page layout--{{ route.layout }}">
-  {{ include("header.html.twig") }}
+<a href="#navigation" class="link sr-only sr-only-focusable bg-white pa2">Skip to navigation</a>
+<a href="#content" class="link sr-only sr-only-focusable bg-white pa2">Skip to main content</a>
+<div class="page layout--{{ route.getOption("layout") }} flex flex-column min-vh-100">
+  {% if not route.hasOption("showHeader") or route.getOption("showHeader") %}
+    {{ include(route.getOption("headerTemplate")|default("header.html.twig")) }}
+  {% endif %}
   {{ include("layout.html.twig") }}
-  {{ include("footer.html.twig") }}
+  {% if not route.hasOption("showFooter") or route.getOption("showFooter") %}
+    {{ include("footer.html.twig") }}
+  {% endif %}
 </div>

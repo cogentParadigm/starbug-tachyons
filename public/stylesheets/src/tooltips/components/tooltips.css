@@ -9,3 +9,38 @@
   transform: translateX(-50%) translateY(-50%) rotate(45deg);
   box-shadow: -1px -2px 8px 0 var(--black-20);
 }
+
+.tooltip-arrow.top-center:after {
+  top: 0;
+  left: 50%;
+  right: auto;
+  bottom: auto;
+}
+
+.tooltip-arrow.bottom-center:after {
+  bottom: -20px;
+  left: 50%;
+  right: auto;
+  top: auto;
+}
+
+.tooltip-arrow.left-center:after {
+  top: 50%;
+  left: 0;
+  right: auto;
+  bottom: auto;
+}
+
+.tooltip-arrow.right-center:after {
+  top: 50%;
+  right: -20px;
+  left: auto;
+  bottom: auto;
+}
+
+.tooltip-arrow.right-top:after {
+  right: -20px;
+  top: 20px;
+  left: auto;
+  bottom: auto;
+}
