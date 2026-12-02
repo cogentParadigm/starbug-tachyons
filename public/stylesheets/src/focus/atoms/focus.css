@@ -1,12 +1,12 @@
-.outset-focus:focus {
+.outset-focus:focus-visible {
   @include focus-outset;
 }
 
-.inset-focus:focus {
+.inset-focus:focus-visible {
   @include focus-inset;
 }
 
-.bg-focus:focus {
+.bg-focus:focus-visible {
   background: var(--focus-bg);
   box-shadow: none;
 }

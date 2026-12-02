@@ -60,12 +60,12 @@
   }
 }
 
-.form-control:focus, .form-control.focused {
+.form-control:focus-visible, .form-control.focused {
   box-shadow: inset 0 0 0 2px var(--focus-shadow-color);
 }
 
 .form-control.form-error {
-  &, &:focus {
+  &, &:focus-visible {
     background: var(--input-error-bg);
     border-color: var(--input-error-color);
   }
@@ -140,8 +140,8 @@ select.form-control, .form-control.dropdown-indicator {
     content: "check_box";
     color: var(--checkbox-checked-color);
   }
-  &:focus + .checkbox-label,
-  .focus-wrapper:focus & + .checkbox-label,
+  &:focus-visible + .checkbox-label,
+  .focus-wrapper:focus-visible & + .checkbox-label,
   .dgrid-selected & + .checkbox-label {
     box-shadow: inset 0 0 0 2px var(--focus-shadow-color);
   }
@@ -190,8 +190,8 @@ select.form-control, .form-control.dropdown-indicator {
     content: "radio_button_checked";
     color: var(--checkbox-checked-color);
   }
-  &:focus + .radio-label,
-  .focus-wrapper:focus & + .radio-label,
+  &:focus-visible + .radio-label,
+  .focus-wrapper:focus-visible & + .radio-label,
   .dgrid-selected & + .radio-label {
     box-shadow: inset 0 0 0 2px var(--focus-shadow-color);
   }

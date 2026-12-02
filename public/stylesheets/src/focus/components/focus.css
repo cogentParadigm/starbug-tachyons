@@ -20,11 +20,11 @@
  * Apply default focus styles
  */
 
-:focus {
+:focus-visible {
   @include focus-reset;
   @include focus-outset;
 }
 
-th:focus, td:focus {
+th:focus-visible, td:focus-visible {
   @include focus-inset;
 }

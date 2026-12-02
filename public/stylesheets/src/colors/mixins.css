@@ -6,13 +6,13 @@
 }
 
 @mixin make-color-hover($name) {
-  .hover-$(name):hover, .hover-$(name):focus { color: var(--$(name)); }
-  .hover-bg-$(name):hover, .hover-bg-$(name):focus { background-color: var(--$(name)); }
-  .hover-b--$(name):hover, .hover-b--$(name):focus { border-color: var(--$(name)); }
+  .hover-$(name):hover, .hover-$(name):focus-visible { color: var(--$(name)); }
+  .hover-bg-$(name):hover, .hover-bg-$(name):focus-visible { background-color: var(--$(name)); }
+  .hover-b--$(name):hover, .hover-b--$(name):focus-visible { border-color: var(--$(name)); }
 }
 
 @mixin make-color-focus($name) {
-  .focus-$(name):focus { color: var(--$(name)); }
-  .focus-bg-$(name):focus { background-color: var(--$(name)); }
-  .focus-b--$(name):focus { border-color: var(--$(name)); }
+  .focus-$(name):focus-visible { color: var(--$(name)); }
+  .focus-bg-$(name):focus-visible { background-color: var(--$(name)); }
+  .focus-b--$(name):focus-visible { border-color: var(--$(name)); }
 }
