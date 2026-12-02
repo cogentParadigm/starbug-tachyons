@@ -1,0 +1,5 @@
+@mixin make-white-space-atoms($suffix: "") {
+  .ws-normal$(suffix) { white-space: normal; }
+  .nowrap$(suffix) { white-space: nowrap; }
+  .pre$(suffix) { white-space: pre; }
+}

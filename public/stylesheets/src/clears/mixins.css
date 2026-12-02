@@ -1,0 +1,6 @@
+@mixin make-clear-atoms($suffix: "") {
+  .cl$(suffix) { clear: left; }
+  .cr$(suffix) { clear: right; }
+  .cb$(suffix) { clear: both; }
+  .cn$(suffix) { clear: none; }
+}

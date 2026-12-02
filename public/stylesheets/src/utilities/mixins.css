@@ -1,0 +1,8 @@
+@mixin make-utility-atoms($suffix: "") {
+  .center$(suffix) {
+    margin-right: auto;
+    margin-left: auto;
+  }
+  .mr-auto$(suffix) { margin-right: auto; }
+  .ml-auto$(suffix) { margin-left: auto; }
+}

@@ -1,0 +1,9 @@
+@media (--breakpoint-not-small) {
+  @include make-utility-atoms(-ns);
+}
+@media (--breakpoint-medium) {
+  @include make-utility-atoms(-m);
+}
+@media (--breakpoint-large) {
+  @include make-utility-atoms(-l);
+}

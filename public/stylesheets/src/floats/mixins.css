@@ -1,0 +1,5 @@
+@mixin make-float-atoms($suffix: "") {
+  .fl$(suffix) { float: left; }
+  .fr$(suffix) { float: right; }
+  .fn$(suffix) { float: none; }
+}

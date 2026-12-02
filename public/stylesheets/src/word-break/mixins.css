@@ -1,0 +1,5 @@
+@mixin make-word-break-atoms($suffix: "") {
+  .word-normal$(suffix) { word-break: normal; }
+  .word-wrap$(suffix) { word-break: break-all; }
+  .word-nowrap$(suffix) { word-break: keep-all; }
+}

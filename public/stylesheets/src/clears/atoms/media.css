@@ -1,0 +1,9 @@
+@media (--breakpoint-not-small) {
+  @include make-clear-atoms(-ns);
+}
+@media (--breakpoint-medium) {
+  @include make-clear-atoms(-m);
+}
+@media (--breakpoint-large) {
+  @include make-clear-atoms(-l);
+}

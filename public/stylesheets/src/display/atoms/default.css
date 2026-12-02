@@ -1,0 +1,6 @@
+@include make-display-atoms();
+
+.dt--fixed {
+  table-layout: fixed;
+  width: 100%;
+}

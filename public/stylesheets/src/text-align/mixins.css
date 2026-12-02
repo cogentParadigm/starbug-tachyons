@@ -1,0 +1,6 @@
+@mixin make-text-align-atoms($suffix: "") {
+  .tl$(suffix) { text-align: left; }
+  .tr$(suffix) { text-align: right; }
+  .tc$(suffix) { text-align: center; }
+  .tj$(suffix) { text-align: justify; }
+}

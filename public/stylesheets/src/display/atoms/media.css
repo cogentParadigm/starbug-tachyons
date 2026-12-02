@@ -1,0 +1,21 @@
+@media (--breakpoint-not-small) {
+  @include make-display-atoms(-ns);
+  .dt--fixed-ns {
+    table-layout: fixed;
+    width: 100%;
+  }
+}
+@media (--breakpoint-medium) {
+  @include make-display-atoms(-m);
+  .dt--fixed-m {
+    table-layout: fixed;
+    width: 100%;
+  }
+}
+@media (--breakpoint-large) {
+  @include make-display-atoms(-l);
+  .dt--fixed-l {
+    table-layout: fixed;
+    width: 100%;
+  }
+}

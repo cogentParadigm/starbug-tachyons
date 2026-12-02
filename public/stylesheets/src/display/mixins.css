@@ -1,0 +1,13 @@
+@mixin make-display-atoms($suffix: "") {
+  .dn$(suffix) { display: none; }
+  .di$(suffix) { display: inline; }
+  .db$(suffix) { display: block; }
+  .dib$(suffix) { display: inline-block; }
+  .dit$(suffix) { display: inline-table; }
+  .dt$(suffix) { display: table; }
+  .dtc$(suffix) { display: table-cell; }
+  .dt-row$(suffix) { display: table-row; }
+  .dt-row-group$(suffix) { display: table-row-group; }
+  .dt-column$(suffix) { display: table-column; }
+  .dt-column-group$(suffix) { display: table-column-group; }
+}

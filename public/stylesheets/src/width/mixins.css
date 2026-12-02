@@ -1,6 +1,30 @@
 @mixin make-width-atoms($suffix: "") {
+  .w1$(suffix) { width: 1rem; }
+  .w2$(suffix) { width: 2rem; }
+  .w3$(suffix) { width: 4rem; }
+  .w4$(suffix) { width: 8rem; }
+  .w5$(suffix) { width: 16rem; }
   .w6$(suffix) { width: 32rem; }
+  .w7$(suffix) { width: 36rem; }
 
-  .w-5$(suffix) { width: 5% }
-  .w-15$(suffix) { width: 15% }
+  .w-5$(suffix) { width: 5%; }
+  .w-10$(suffix) { width: 10%; }
+  .w-15$(suffix) { width: 15%; }
+  .w-20$(suffix) { width: 20%; }
+  .w-25$(suffix) { width: 25%; }
+  .w-30$(suffix) { width: 30%; }
+  .w-33$(suffix) { width: 33%; }
+  .w-34$(suffix) { width: 34%; }
+  .w-40$(suffix) { width: 40%; }
+  .w-50$(suffix) { width: 50%; }
+  .w-60$(suffix) { width: 60%; }
+  .w-70$(suffix) { width: 70%; }
+  .w-75$(suffix) { width: 75%; }
+  .w-80$(suffix) { width: 80%; }
+  .w-90$(suffix) { width: 90%; }
+  .w-100$(suffix) { width: 100%; }
+
+  .w-third$(suffix) { width: calc(100% / 3); }
+  .w-two-thirds$(suffix) { width: calc(100% / 1.5); }
+  .w-auto$(suffix) { width: auto; }
 }

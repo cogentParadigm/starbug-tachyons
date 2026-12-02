@@ -1,0 +1,9 @@
+@media (--breakpoint-not-small) {
+  @include make-word-break-atoms(-ns);
+}
+@media (--breakpoint-medium) {
+  @include make-word-break-atoms(-m);
+}
+@media (--breakpoint-large) {
+  @include make-word-break-atoms(-l);
+}

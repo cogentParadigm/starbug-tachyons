@@ -1,0 +1,6 @@
+// Equivalent to .overflow-y-scroll
+.overflow-container {
+  overflow-y: scroll;
+}
+
+@include make-utility-atoms();
