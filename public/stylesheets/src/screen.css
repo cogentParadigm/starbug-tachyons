@@ -20,6 +20,8 @@
 @import "./white-space/mixins.css";
 @import "./word-break/mixins.css";
 @import "./utilities/mixins.css";
+@import "./spacing/mixins.css";
+@import "./negative-margins/mixins.css";
 
 
 // 2. External libraries and 3rd party components
@@ -85,6 +87,8 @@
 @import "./word-break/atoms/default.css";
 @import "./utilities/atoms/default.css";
 @import "./visibility/atoms/default.css";
+@import "./spacing/atoms/default.css";
+@import "./negative-margins/atoms/default.css";
 @import "./width/atoms/default.css";
 @import "./flexbox/atoms/default.css";
 @import "./coordinates/atoms/default.css";
@@ -109,6 +113,8 @@
 @import "./word-break/atoms/media.css";
 @import "./utilities/atoms/media.css";
 @import "./visibility/atoms/media.css";
+@import "./spacing/atoms/media.css";
+@import "./negative-margins/atoms/media.css";
 @import "./flexbox/atoms/media.css";
 @import "./coordinates/atoms/media.css";
 @import "./z-index/atoms/media.css";

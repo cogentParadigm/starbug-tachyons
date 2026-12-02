@@ -1,0 +1,114 @@
+@mixin make-spacing-atoms($suffix: "") {
+  .pa0$(suffix) { padding: var(--spacing-none); }
+  .pa1$(suffix) { padding: var(--spacing-extra-small); }
+  .pa2$(suffix) { padding: var(--spacing-small); }
+  .pa3$(suffix) { padding: var(--spacing-medium); }
+  .pa4$(suffix) { padding: var(--spacing-large); }
+  .pa5$(suffix) { padding: var(--spacing-extra-large); }
+  .pa6$(suffix) { padding: var(--spacing-extra-extra-large); }
+  .pa7$(suffix) { padding: var(--spacing-extra-extra-extra-large); }
+  .pl0$(suffix) { padding-left: var(--spacing-none); }
+  .pl1$(suffix) { padding-left: var(--spacing-extra-small); }
+  .pl2$(suffix) { padding-left: var(--spacing-small); }
+  .pl3$(suffix) { padding-left: var(--spacing-medium); }
+  .pl4$(suffix) { padding-left: var(--spacing-large); }
+  .pl5$(suffix) { padding-left: var(--spacing-extra-large); }
+  .pl6$(suffix) { padding-left: var(--spacing-extra-extra-large); }
+  .pl7$(suffix) { padding-left: var(--spacing-extra-extra-extra-large); }
+  .pr0$(suffix) { padding-right: var(--spacing-none); }
+  .pr1$(suffix) { padding-right: var(--spacing-extra-small); }
+  .pr2$(suffix) { padding-right: var(--spacing-small); }
+  .pr3$(suffix) { padding-right: var(--spacing-medium); }
+  .pr4$(suffix) { padding-right: var(--spacing-large); }
+  .pr5$(suffix) { padding-right: var(--spacing-extra-large); }
+  .pr6$(suffix) { padding-right: var(--spacing-extra-extra-large); }
+  .pr7$(suffix) { padding-right: var(--spacing-extra-extra-extra-large); }
+  .pb0$(suffix) { padding-bottom: var(--spacing-none); }
+  .pb1$(suffix) { padding-bottom: var(--spacing-extra-small); }
+  .pb2$(suffix) { padding-bottom: var(--spacing-small); }
+  .pb3$(suffix) { padding-bottom: var(--spacing-medium); }
+  .pb4$(suffix) { padding-bottom: var(--spacing-large); }
+  .pb5$(suffix) { padding-bottom: var(--spacing-extra-large); }
+  .pb6$(suffix) { padding-bottom: var(--spacing-extra-extra-large); }
+  .pb7$(suffix) { padding-bottom: var(--spacing-extra-extra-extra-large); }
+  .pt0$(suffix) { padding-top: var(--spacing-none); }
+  .pt1$(suffix) { padding-top: var(--spacing-extra-small); }
+  .pt2$(suffix) { padding-top: var(--spacing-small); }
+  .pt3$(suffix) { padding-top: var(--spacing-medium); }
+  .pt4$(suffix) { padding-top: var(--spacing-large); }
+  .pt5$(suffix) { padding-top: var(--spacing-extra-large); }
+  .pt6$(suffix) { padding-top: var(--spacing-extra-extra-large); }
+  .pt7$(suffix) { padding-top: var(--spacing-extra-extra-extra-large); }
+  .pv0$(suffix) { padding-top: var(--spacing-none); padding-bottom: var(--spacing-none); }
+  .pv1$(suffix) { padding-top: var(--spacing-extra-small); padding-bottom: var(--spacing-extra-small); }
+  .pv2$(suffix) { padding-top: var(--spacing-small); padding-bottom: var(--spacing-small); }
+  .pv3$(suffix) { padding-top: var(--spacing-medium); padding-bottom: var(--spacing-medium); }
+  .pv4$(suffix) { padding-top: var(--spacing-large); padding-bottom: var(--spacing-large); }
+  .pv5$(suffix) { padding-top: var(--spacing-extra-large); padding-bottom: var(--spacing-extra-large); }
+  .pv6$(suffix) { padding-top: var(--spacing-extra-extra-large); padding-bottom: var(--spacing-extra-extra-large); }
+  .pv7$(suffix) { padding-top: var(--spacing-extra-extra-extra-large); padding-bottom: var(--spacing-extra-extra-extra-large); }
+  .ph0$(suffix) { padding-left: var(--spacing-none); padding-right: var(--spacing-none); }
+  .ph1$(suffix) { padding-left: var(--spacing-extra-small); padding-right: var(--spacing-extra-small); }
+  .ph2$(suffix) { padding-left: var(--spacing-small); padding-right: var(--spacing-small); }
+  .ph3$(suffix) { padding-left: var(--spacing-medium); padding-right: var(--spacing-medium); }
+  .ph4$(suffix) { padding-left: var(--spacing-large); padding-right: var(--spacing-large); }
+  .ph5$(suffix) { padding-left: var(--spacing-extra-large); padding-right: var(--spacing-extra-large); }
+  .ph6$(suffix) { padding-left: var(--spacing-extra-extra-large); padding-right: var(--spacing-extra-extra-large); }
+  .ph7$(suffix) { padding-left: var(--spacing-extra-extra-extra-large); padding-right: var(--spacing-extra-extra-extra-large); }
+  .ma0$(suffix) { margin: var(--spacing-none); }
+  .ma1$(suffix) { margin: var(--spacing-extra-small); }
+  .ma2$(suffix) { margin: var(--spacing-small); }
+  .ma3$(suffix) { margin: var(--spacing-medium); }
+  .ma4$(suffix) { margin: var(--spacing-large); }
+  .ma5$(suffix) { margin: var(--spacing-extra-large); }
+  .ma6$(suffix) { margin: var(--spacing-extra-extra-large); }
+  .ma7$(suffix) { margin: var(--spacing-extra-extra-extra-large); }
+  .ml0$(suffix) { margin-left: var(--spacing-none); }
+  .ml1$(suffix) { margin-left: var(--spacing-extra-small); }
+  .ml2$(suffix) { margin-left: var(--spacing-small); }
+  .ml3$(suffix) { margin-left: var(--spacing-medium); }
+  .ml4$(suffix) { margin-left: var(--spacing-large); }
+  .ml5$(suffix) { margin-left: var(--spacing-extra-large); }
+  .ml6$(suffix) { margin-left: var(--spacing-extra-extra-large); }
+  .ml7$(suffix) { margin-left: var(--spacing-extra-extra-extra-large); }
+  .mr0$(suffix) { margin-right: var(--spacing-none); }
+  .mr1$(suffix) { margin-right: var(--spacing-extra-small); }
+  .mr2$(suffix) { margin-right: var(--spacing-small); }
+  .mr3$(suffix) { margin-right: var(--spacing-medium); }
+  .mr4$(suffix) { margin-right: var(--spacing-large); }
+  .mr5$(suffix) { margin-right: var(--spacing-extra-large); }
+  .mr6$(suffix) { margin-right: var(--spacing-extra-extra-large); }
+  .mr7$(suffix) { margin-right: var(--spacing-extra-extra-extra-large); }
+  .mb0$(suffix) { margin-bottom: var(--spacing-none); }
+  .mb1$(suffix) { margin-bottom: var(--spacing-extra-small); }
+  .mb2$(suffix) { margin-bottom: var(--spacing-small); }
+  .mb3$(suffix) { margin-bottom: var(--spacing-medium); }
+  .mb4$(suffix) { margin-bottom: var(--spacing-large); }
+  .mb5$(suffix) { margin-bottom: var(--spacing-extra-large); }
+  .mb6$(suffix) { margin-bottom: var(--spacing-extra-extra-large); }
+  .mb7$(suffix) { margin-bottom: var(--spacing-extra-extra-extra-large); }
+  .mt0$(suffix) { margin-top: var(--spacing-none); }
+  .mt1$(suffix) { margin-top: var(--spacing-extra-small); }
+  .mt2$(suffix) { margin-top: var(--spacing-small); }
+  .mt3$(suffix) { margin-top: var(--spacing-medium); }
+  .mt4$(suffix) { margin-top: var(--spacing-large); }
+  .mt5$(suffix) { margin-top: var(--spacing-extra-large); }
+  .mt6$(suffix) { margin-top: var(--spacing-extra-extra-large); }
+  .mt7$(suffix) { margin-top: var(--spacing-extra-extra-extra-large); }
+  .mv0$(suffix) { margin-top: var(--spacing-none); margin-bottom: var(--spacing-none); }
+  .mv1$(suffix) { margin-top: var(--spacing-extra-small); margin-bottom: var(--spacing-extra-small); }
+  .mv2$(suffix) { margin-top: var(--spacing-small); margin-bottom: var(--spacing-small); }
+  .mv3$(suffix) { margin-top: var(--spacing-medium); margin-bottom: var(--spacing-medium); }
+  .mv4$(suffix) { margin-top: var(--spacing-large); margin-bottom: var(--spacing-large); }
+  .mv5$(suffix) { margin-top: var(--spacing-extra-large); margin-bottom: var(--spacing-extra-large); }
+  .mv6$(suffix) { margin-top: var(--spacing-extra-extra-large); margin-bottom: var(--spacing-extra-extra-large); }
+  .mv7$(suffix) { margin-top: var(--spacing-extra-extra-extra-large); margin-bottom: var(--spacing-extra-extra-extra-large); }
+  .mh0$(suffix) { margin-left: var(--spacing-none); margin-right: var(--spacing-none); }
+  .mh1$(suffix) { margin-left: var(--spacing-extra-small); margin-right: var(--spacing-extra-small); }
+  .mh2$(suffix) { margin-left: var(--spacing-small); margin-right: var(--spacing-small); }
+  .mh3$(suffix) { margin-left: var(--spacing-medium); margin-right: var(--spacing-medium); }
+  .mh4$(suffix) { margin-left: var(--spacing-large); margin-right: var(--spacing-large); }
+  .mh5$(suffix) { margin-left: var(--spacing-extra-large); margin-right: var(--spacing-extra-large); }
+  .mh6$(suffix) { margin-left: var(--spacing-extra-extra-large); margin-right: var(--spacing-extra-extra-large); }
+  .mh7$(suffix) { margin-left: var(--spacing-extra-extra-extra-large); margin-right: var(--spacing-extra-extra-extra-large); }
+}

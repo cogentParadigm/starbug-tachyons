@@ -1,0 +1,37 @@
+@mixin make-negative-margin-atoms($suffix: "") {
+  .na1$(suffix) { margin: calc(-1 * var(--spacing-extra-small)); }
+  .na2$(suffix) { margin: calc(-1 * var(--spacing-small)); }
+  .na3$(suffix) { margin: calc(-1 * var(--spacing-medium)); }
+  .na4$(suffix) { margin: calc(-1 * var(--spacing-large)); }
+  .na5$(suffix) { margin: calc(-1 * var(--spacing-extra-large)); }
+  .na6$(suffix) { margin: calc(-1 * var(--spacing-extra-extra-large)); }
+  .na7$(suffix) { margin: calc(-1 * var(--spacing-extra-extra-extra-large)); }
+  .nl1$(suffix) { margin-left: calc(-1 * var(--spacing-extra-small)); }
+  .nl2$(suffix) { margin-left: calc(-1 * var(--spacing-small)); }
+  .nl3$(suffix) { margin-left: calc(-1 * var(--spacing-medium)); }
+  .nl4$(suffix) { margin-left: calc(-1 * var(--spacing-large)); }
+  .nl5$(suffix) { margin-left: calc(-1 * var(--spacing-extra-large)); }
+  .nl6$(suffix) { margin-left: calc(-1 * var(--spacing-extra-extra-large)); }
+  .nl7$(suffix) { margin-left: calc(-1 * var(--spacing-extra-extra-extra-large)); }
+  .nr1$(suffix) { margin-right: calc(-1 * var(--spacing-extra-small)); }
+  .nr2$(suffix) { margin-right: calc(-1 * var(--spacing-small)); }
+  .nr3$(suffix) { margin-right: calc(-1 * var(--spacing-medium)); }
+  .nr4$(suffix) { margin-right: calc(-1 * var(--spacing-large)); }
+  .nr5$(suffix) { margin-right: calc(-1 * var(--spacing-extra-large)); }
+  .nr6$(suffix) { margin-right: calc(-1 * var(--spacing-extra-extra-large)); }
+  .nr7$(suffix) { margin-right: calc(-1 * var(--spacing-extra-extra-extra-large)); }
+  .nb1$(suffix) { margin-bottom: calc(-1 * var(--spacing-extra-small)); }
+  .nb2$(suffix) { margin-bottom: calc(-1 * var(--spacing-small)); }
+  .nb3$(suffix) { margin-bottom: calc(-1 * var(--spacing-medium)); }
+  .nb4$(suffix) { margin-bottom: calc(-1 * var(--spacing-large)); }
+  .nb5$(suffix) { margin-bottom: calc(-1 * var(--spacing-extra-large)); }
+  .nb6$(suffix) { margin-bottom: calc(-1 * var(--spacing-extra-extra-large)); }
+  .nb7$(suffix) { margin-bottom: calc(-1 * var(--spacing-extra-extra-extra-large)); }
+  .nt1$(suffix) { margin-top: calc(-1 * var(--spacing-extra-small)); }
+  .nt2$(suffix) { margin-top: calc(-1 * var(--spacing-small)); }
+  .nt3$(suffix) { margin-top: calc(-1 * var(--spacing-medium)); }
+  .nt4$(suffix) { margin-top: calc(-1 * var(--spacing-large)); }
+  .nt5$(suffix) { margin-top: calc(-1 * var(--spacing-extra-large)); }
+  .nt6$(suffix) { margin-top: calc(-1 * var(--spacing-extra-extra-large)); }
+  .nt7$(suffix) { margin-top: calc(-1 * var(--spacing-extra-extra-extra-large)); }
+}

@@ -1,0 +1,9 @@
+@media (--breakpoint-not-small) {
+  @include make-negative-margin-atoms(-ns);
+}
+@media (--breakpoint-medium) {
+  @include make-negative-margin-atoms(-m);
+}
+@media (--breakpoint-large) {
+  @include make-negative-margin-atoms(-l);
+}
