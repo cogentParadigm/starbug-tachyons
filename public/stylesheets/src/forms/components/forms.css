@@ -129,6 +129,41 @@ select.form-control, .form-control.dropdown-indicator {
   padding-right: calc(var(--input-padding-horizontal) + var(--input-padding-horizontal) + 24px);
 }
 
+.input-indicator {
+  position: relative;
+}
+.input-indicator {
+  &:before {
+    position: absolute;
+    left: 1px;
+    top: 1px;
+    padding: var(--input-padding);
+    pointer-events: none;
+    @extend .material-icons;
+    content: attr(data-input-indicator);
+    color: var(--input-border-color);
+    line-height: calc(var(--base-font-size) * 1.5);
+    transition: border-color 0.2s;
+  }
+  &:hover:before {
+    color: var(--input-border-hover-color);
+  }
+}
+.input-indicator-right:before {
+  right: 1px;
+  left: auto;
+}
+.input-indicator-highlight:before {
+  color: var(--link-color);
+}
+.input-indicator .form-control {
+  padding-left: calc(var(--input-padding-horizontal) + var(--input-padding-horizontal) + 24px);
+}
+.input-indicator-right .form-control {
+  padding-left: var(--input-padding-horizontal);
+  padding-right: calc(var(--input-padding-horizontal) + var(--input-padding-horizontal) + 24px);
+}
+
 .checkbox {
   opacity: 0;
   position: absolute;
