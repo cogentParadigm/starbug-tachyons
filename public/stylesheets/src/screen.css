@@ -72,7 +72,34 @@
 // -----------------------------------------------------------
 @import "./focus/atoms/focus.css";
 @import "./focus/atoms/z-index.css";
-@import "./tachyons/atoms/default.css";
+@import "./box-sizing/atoms/default.css";
+@import "./aspect-ratios/atoms/default.css";
+@import "./images/atoms/default.css";
+@import "./background-size/atoms/default.css";
+@import "./background-position/atoms/default.css";
+@import "./outlines/atoms/default.css";
+@import "./borders/atoms/default.css";
+@import "./border-radius/atoms/default.css";
+@import "./border-style/atoms/default.css";
+@import "./border-widths/atoms/default.css";
+@import "./box-shadow/atoms/default.css";
+@import "./code/atoms/default.css";
+@import "./font-family/atoms/default.css";
+@import "./font-style/atoms/default.css";
+@import "./font-weight/atoms/default.css";
+@import "./heights/atoms/default.css";
+@import "./line-height/atoms/default.css";
+@import "./lists/atoms/default.css";
+@import "./max-widths/atoms/default.css";
+@import "./overflow/atoms/default.css";
+@import "./rotations/atoms/default.css";
+@import "./tables/atoms/default.css";
+@import "./text-decoration/atoms/default.css";
+@import "./text-transform/atoms/default.css";
+@import "./typography/atoms/default.css";
+@import "./vertical-align/atoms/default.css";
+@import "./hovers/atoms/default.css";
+@import "./nested/atoms/default.css";
 @import "./type/atoms/default.css";
 @import "./translations/atoms/default.css";
 @import "./open/atoms/default.css";
@@ -95,6 +122,7 @@
 @import "./z-index/atoms/default.css";
 @import "./letter-spacing/atoms/default.css";
 @import "./position/atoms/default.css";
+@import "./colors/variables/default.css";
 @import "./colors/atoms/default.css";
 
 
@@ -104,6 +132,26 @@
 //
 // -----------------------------------------------------------
 
+@import "./aspect-ratios/atoms/media.css";
+@import "./background-size/atoms/media.css";
+@import "./background-position/atoms/media.css";
+@import "./outlines/atoms/media.css";
+@import "./borders/atoms/media.css";
+@import "./border-radius/atoms/media.css";
+@import "./border-style/atoms/media.css";
+@import "./border-widths/atoms/media.css";
+@import "./box-shadow/atoms/media.css";
+@import "./font-style/atoms/media.css";
+@import "./font-weight/atoms/media.css";
+@import "./heights/atoms/media.css";
+@import "./line-height/atoms/media.css";
+@import "./max-widths/atoms/media.css";
+@import "./overflow/atoms/media.css";
+@import "./rotations/atoms/media.css";
+@import "./text-decoration/atoms/media.css";
+@import "./text-transform/atoms/media.css";
+@import "./typography/atoms/media.css";
+@import "./vertical-align/atoms/media.css";
 @import "./width/atoms/media.css";
 @import "./display/atoms/media.css";
 @import "./clears/atoms/media.css";
