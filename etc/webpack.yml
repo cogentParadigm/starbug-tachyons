@@ -4,3 +4,6 @@ options:
     tachyons: themes/tachyons/js/index.js
 aliases:
   tachyons: themes/tachyons/public/js/
+  "ui/form/theme/dropdown/default$": vendor/starbug/ui/js/form/theme/dropdown/tachyons.js
+  "ui/form/theme/uploadButton/default$": vendor/starbug/ui/js/form/theme/uploadButton/tachyons.js
+  "ui/form/theme/MultipleSelect/default$": vendor/starbug/ui/js/form/theme/MultipleSelect/tachyons.js
