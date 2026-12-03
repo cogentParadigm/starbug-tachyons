@@ -1,0 +1,56 @@
+/* Default state (hidden) */
+[popover] {
+  /* effect/animation */
+  opacity: 0;
+  transition:
+    opacity 0.3s ease-out,
+    overlay 0.3s ease-out allow-discrete,
+    display 0.3s ease-out allow-discrete;
+  position: absolute;
+}
+
+/* State when open */
+[popover]:popover-open {
+  opacity: 1;
+  display: block;
+}
+
+/* Styles for the entry transition (from initial state to open state) */
+@starting-style {
+  [popover]:popover-open {
+    opacity: 0;
+    display: block;
+  }
+}
+
+/* appearance */
+.popover {
+  background: var(--white);
+  color: var(--near-black);
+  max-width: 450px;
+  border-radius: 0.25rem;
+  margin: 0;
+  padding: 0;
+  border: none;
+  overflow: visible;
+  inset: auto;
+  filter:
+    drop-shadow(1px 0 0 var(--light-gray))
+    drop-shadow(-1px 0 0 var(--light-gray))
+    drop-shadow(0 1px 0 var(--light-gray))
+    drop-shadow(0 -1px 0 var(--light-gray))
+    drop-shadow(0 4px 12px rgba(0,0,0,0.15));
+}
+
+.popover-title {
+  margin: 0;
+  padding: 0.5rem 1rem 0.25rem;
+  font-size: var(--f9-size);
+  font-weight: 600;
+}
+
+.popover-content {
+  padding: 0.25rem 1rem 1rem;
+  font-size: var(--f9-size);
+  font-weight: 400;
+}
