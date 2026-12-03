@@ -7,6 +7,10 @@
   --btn-default-bg: var(--white);
   --btn-default-border-color: var(--moon-gray);
 
+  --btn-primary-color: var(--white);
+  --btn-primary-bg: var(--brand-green);
+  --btn-primary-border-color: var(--brand-green);
+
   --btn-gray-color: var(--white);
   --btn-gray-bg: var(--gray);
   --btn-gray-border-color: var(--gray);
@@ -56,6 +60,10 @@
 
 .btn-default {
   @include btn-variant(var(--btn-default-color), var(--btn-default-bg), var(--btn-default-border-color));
+}
+
+.btn-primary {
+  @include btn-variant(var(--btn-primary-color), var(--btn-primary-bg), var(--btn-primary-border-color));
 }
 
 .btn-gray {
